@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e6f7fa, #d7eef2);
+  min-height: 100vh;
+  color: #245760;
+}
+
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.login-card {
+  background: rgba(255, 255, 255, 0.96);
+  width: 100%;
+  max-width: 420px;
+  padding: 44px 32px;
+  border-radius: 24px;
+  box-shadow: 0 18px 40px rgba(20, 147, 171, 0.15);
+  text-align: center;
+  border: 1px solid rgba(20, 147, 171, 0.12);
+}
+
+.login-card h1 {
+  color: #1493ab;
+  margin-bottom: 8px;
+  font-size: 2rem;
+  letter-spacing: 0.5px;
+}
+
+.login-card p {
+  color: #4e7680;
+  margin-bottom: 28px;
+  font-size: 0.98rem;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.login-card label {
+  margin-bottom: 8px;
+  color: #245760;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.login-card input {
+  margin-bottom: 18px;
+  padding: 13px 14px;
+  border: 1px solid #b9dde2;
+  border-radius: 12px;
+  font-size: 1rem;
+  background-color: #fff;
+  transition: 0.25s ease;
+  outline: none;
+}
+
+.login-card input:focus {
+  border-color: #1493ab;
+  box-shadow: 0 0 0 3px rgba(20, 147, 171, 0.18);
+}
+
+.login-card button {
+  background: linear-gradient(135deg, #1493ab, #0f7f94);
+  color: white;
+  border: none;
+  padding: 13px;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 6px;
+}
+
+.login-card button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 18px rgba(20, 147, 171, 0.25);
+}
+
+.login-card button:active {
+  transform: translateY(0);
+}
+
+.login-card a {
+  display: inline-block;
+  margin-top: 18px;
+  color: #1493ab;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.login-card a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 32px 22px;
+    border-radius: 18px;
+  }
+
+  .login-card h1 {
+    font-size: 1.7rem;
+  }
+
+  .login-card input,
+  .login-card button {
+    font-size: 0.95rem;
+  }
+}
